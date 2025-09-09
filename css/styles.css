@@ -1,0 +1,117 @@
+/* ========================================
+   IMPORT DE LA POLICE
+   ======================================== */
+
+/* ========================================
+   RÉINITIALISATION / BASE
+   ======================================== */
+
+* { box-sizing: border-box }
+
+body {
+    font-family: sans-serif;
+    color: black;
+    margin: 0;
+}
+
+/* ========================================
+   HEADER
+   ======================================== */
+
+header {
+    text-align: center;
+    padding: 0.5rem;
+}
+
+h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+/* ========================================
+   NAVIGATION
+   ======================================== */
+
+nav ul {
+    list-style: none;
+    padding: 0;    /*annule le padding et le margin qui s'installe à gauche*/
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+     margin: 0.5rem 0.75rem;
+    padding: 0.5rem 0.5rem;
+}
+
+nav a {
+    color: red;
+    text-decoration: none;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: darkgray;
+    text-decoration: underline;
+}
+
+#bloc-nav {
+    background-color: lightgray;
+    padding: 0.5rem;
+}
+
+#recherche {
+    padding: 0.1rem;
+    margin-bottom: 1rem;
+}
+
+
+/* ========================================
+   CONTENU PRINCIPAL
+   ======================================== */
+
+main { 
+    text-align: center;
+    margin: 0.75rem;
+}
+
+p {
+    text-align: justify;
+}
+
+h2 {
+    margin: 0;
+    text-align: center;
+}
+
+h3 {
+    text-align: left;
+   
+}
+
+#trait {
+    background-color: lightgrey;
+    padding: 0.1rem;
+    margin-bottom: 1rem;
+}
+
+img {
+    border: solid 0.1rem;
+    border-radius: 20px;
+
+}
+
+
+/* ========================================
+   FOOTER
+   ======================================== */
+     
+footer {
+    background-color: lightgrey;
+}
+
+footer p {
+    text-align: center;
+    padding: 0.2rem;
+    margin: 0;
+}
